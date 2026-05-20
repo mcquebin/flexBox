@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.caja {
+    background-color: lightgreen;
+    padding: 30px;
+    border: 2px solid black;
+}

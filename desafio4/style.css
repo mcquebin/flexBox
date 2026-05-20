@@ -1,0 +1,16 @@
+.kevin {
+    display: flex;
+    height: 300px;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: lightcoral;
+    padding: 20px;
+}
+
+.mateo {
+    flex: 1;
+    background-color: lightblue;
+    padding: 20px;
+}

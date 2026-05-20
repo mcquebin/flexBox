@@ -1,0 +1,30 @@
+.contenedor {
+    display: flex;
+    align-items: flex-end;
+    height: 250px;
+    border: 2px solid black;
+}
+
+.caja {
+    width: 80px;
+    margin: 5px;
+    background-color: lightgreen;
+    text-align: center;
+    color: black;
+}
+
+.caja1 {
+    height: 60px;
+}
+
+.caja2 {
+    height: 150px;
+}
+
+.caja3 {
+    height: 100px;
+}
+
+.caja4 {
+    height: 200px;
+}
